@@ -426,6 +426,23 @@ sources:
     min-version: 8.0.8
     checksum: false
 
+  threatdefence/agentic-attack-detections:
+    summary: Detection rules for AI agent attack frameworks
+    description: |
+      Rules for the network traces of agentic attack frameworks (ARTEX, Cairn,
+      PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero and
+      others), written from each framework's source code and public incident
+      reports. This file holds the high and medium confidence rules, the part
+      suited to running inline. Low confidence hunting rules and address rules
+      are published as separate files in the same release.
+    vendor: Agentic Attack Detections
+    license: MIT
+    url: https://github.com/ThreatDefence/agentic-attack-detections/releases/latest/download/agentic-attack-detections.rules
+    homepage: https://github.com/ThreatDefence/agentic-attack-detections
+    support-url: https://github.com/ThreatDefence/agentic-attack-detections/issues
+    min-version: 8.0.0
+    checksum: true
+
 versions:
   suricata:
     recommended: 8.0.8
