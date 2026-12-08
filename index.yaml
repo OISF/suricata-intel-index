@@ -426,6 +426,25 @@ sources:
     min-version: 8.0.8
     checksum: false
 
+  netapi/compromised:
+    summary: NetAPI live compromised domains and attacking IPv4 addresses
+    description: |
+      Datasets of NetAPI's two live lists, rebuilt every hour. Domains:
+      malware and botnet domains, including those now held by sinkholes,
+      domains tied to confirmed phishing through shared name servers,
+      addresses and redirects, and the phishing domains of CERT Polska,
+      matched in DNS queries, HTTP host and TLS / QUIC server name (a listed
+      registrable domain also matches its subdomains). IPs: addresses that
+      attacked the NetAPI honeypot sensors in the last 48 hours, alert on
+      inbound traffic to $HOME_NET, at most one alert per source an hour.
+    vendor: NetAPI
+    license: CC-BY-4.0
+    url: https://netapi.com/api2/netapi-suricata.tar.gz
+    homepage: https://netapi.com/help/api/#suricata
+    support-url: https://github.com/coderockers/netapi/issues
+    min-version: 8.0.0
+    checksum: false
+
 versions:
   suricata:
     recommended: 8.0.8
